@@ -65,10 +65,4 @@ Proiectul MOVIX urmărește îmbinarea unui design modern cu o navigare intuitiv
 
 ![Planificarea proiectului](Screenshot%202026-11-30%20004959.png)
 
-![Organizarea proiectului](Screenshot%202026-11-30%20010600.png)
-
-## Planificarea și organizarea proiectului
-
-![Planificarea proiectului](Screenshot%202026-11-30%20004959.png)
-
-![Organizarea proiectului](Screenshot%202026-11-30%20005048.png)
+![Organizarea proiectului](Screenshot%202026-11-30%20010800.png)
