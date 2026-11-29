@@ -56,3 +56,7 @@ Grupa: PP2515
 ## Concluzie
 
 Proiectul MOVIX urmărește îmbinarea unui design modern cu o navigare intuitivă și funcționalități specifice unei platforme cinematografice. Prototipul demonstrează fluxul de utilizare, de la alegerea unui film până la obținerea biletului digital.
+
+## Prototipul aplicației MOVIX
+
+![Prototipul complet MOVIX](main.png)
